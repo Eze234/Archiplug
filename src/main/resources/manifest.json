@@ -1,0 +1,19 @@
+{
+  "Group": "xyz.eze",
+  "Name": "ArchiPlug",
+  "Version": "1.0.0",
+  "Description": "Archilugua en hytale :v",
+  "Authors": [
+    {
+      "Name": "EzeWithZ",
+      "Email": "eze@ezezzz.xyz",
+      "Url": "https://github.com/Eze234"
+    }
+  ],
+  "Website": "https://ezezzz.xyz",
+  "ServerVersion": "*",
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "DisabledByDefault": false,
+  "Main": "xyz.eze.Main"
+}
