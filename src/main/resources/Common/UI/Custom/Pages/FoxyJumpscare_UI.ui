@@ -1,0 +1,17 @@
+Group #MainPage {
+    Anchor: (Full: 0);
+
+
+    Group #F1  { Visible: true;  Background: PatchStyle(TexturePath: "../Common/Foxy/1.png");  Anchor: (Full: 0); }
+    Group #F2  { Visible: false; Background: PatchStyle(TexturePath: "../Common/Foxy/2.png");  Anchor: (Full: 0); }
+    Group #F3  { Visible: false; Background: PatchStyle(TexturePath: "../Common/Foxy/3.png");  Anchor: (Full: 0); }
+    Group #F4  { Visible: false; Background: PatchStyle(TexturePath: "../Common/Foxy/4.png");  Anchor: (Full: 0); }
+    Group #F5  { Visible: false; Background: PatchStyle(TexturePath: "../Common/Foxy/5.png");  Anchor: (Full: 0); }
+    Group #F6  { Visible: false; Background: PatchStyle(TexturePath: "../Common/Foxy/6.png");  Anchor: (Full: 0); }
+    Group #F7  { Visible: false; Background: PatchStyle(TexturePath: "../Common/Foxy/7.png");  Anchor: (Full: 0); }
+    Group #F8  { Visible: false; Background: PatchStyle(TexturePath: "../Common/Foxy/8.png");  Anchor: (Full: 0); }
+    Group #F9  { Visible: false; Background: PatchStyle(TexturePath: "../Common/Foxy/9.png");  Anchor: (Full: 0); }
+    Group #F10 { Visible: false; Background: PatchStyle(TexturePath: "../Common/Foxy/10.png"); Anchor: (Full: 0); }
+    Group #F11 { Visible: false; Background: PatchStyle(TexturePath: "../Common/Foxy/11.png"); Anchor: (Full: 0); }
+    Group #F12 { Visible: false; Background: PatchStyle(TexturePath: "../Common/Foxy/12.png"); Anchor: (Full: 0); }
+}

@@ -31,10 +31,10 @@ public class Main extends JavaPlugin {
     protected void setup() {
         /* Commands */
         this.getCommandRegistry().registerCommand(new Msg());
+        this.getCommandRegistry().registerCommand(new Screamer());
 
         /* Listeners */
         this.getEventRegistry().registerGlobal(PlayerConnectEvent.class, Player::onPlayerConnect);
-        this.getEventRegistry().registerGlobal(PlayerReadyEvent.class, Player::onPlayerReady);
 
         /* Systems */
         Universe.get().getEntityStoreRegistry().registerSystem(new PlayerDeathSystem());

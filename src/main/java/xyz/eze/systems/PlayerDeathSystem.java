@@ -30,7 +30,7 @@ public class PlayerDeathSystem extends DeathSystems.OnDeathSystem {
 
         Universe.get().sendMessage(Message.join(
                 Message.raw("%player%".replace("%player%", playerComponent.getDisplayName())).color(Color.RED),
-                Message.raw(" Murió, re peton").color(Color.WHITE)
+                Message.raw(" Murió tragicamente").color(Color.WHITE)
         ));
     }
 }

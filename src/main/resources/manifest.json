@@ -15,5 +15,6 @@
   "Dependencies": {},
   "OptionalDependencies": {},
   "DisabledByDefault": false,
-  "Main": "xyz.eze.Main"
+  "Main": "xyz.eze.Main",
+  "IncludesAssetPack": true
 }

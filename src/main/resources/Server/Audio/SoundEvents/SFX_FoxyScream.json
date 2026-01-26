@@ -1,0 +1,17 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/foxyscream.ogg"
+      ],
+      "Volume": 0,
+      "RandomSettings": {
+        "MinPitch": 0,
+        "MaxPitch": 0
+      }
+    }
+  ],
+  "Volume": 0,
+  "Pitch": 0,
+  "AudioCategory": "AudioCat_Inventory"
+}
